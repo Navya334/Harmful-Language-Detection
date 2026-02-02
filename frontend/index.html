@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Harmful Language Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background -->
+    <div class="bg"></div>
+
+    <!-- Theme Icons -->
+    <div class="theme-icons">
+        <span class="icon sun" onclick="setLight()">🔆</span>
+        <span class="icon moon" onclick="setDark()">🌙</span>
+    </div>
+
+    <!-- Main -->
+    <div class="wrapper">
+
+        <!-- Input Card -->
+        <div class="card">
+            <div class="card-header">
+                🧪 Harmful Language Detection
+            </div>
+
+            <div class="card-body">
+                <textarea
+                    id="inputText"
+                    placeholder="Enter any sentence to check for harmful language... "></textarea>
+
+                <button type="button" class="btn" onclick="detectHate()">
+                    Check Text
+                </button>
+
+                <!-- ✅ CLEAR BUTTON -->
+                <button type="button" class="btn clear-btn" onclick="clearText()">
+                    Clear
+                </button>
+            </div>
+        </div>
+
+        <!-- Loader -->
+        <div class="loader" id="loader"></div>
+
+        <!-- Result Card -->
+        <div class="card result-card" id="resultCard">
+            <div class="card-header success">
+                📊 Analysis Result
+            </div>
+            <div class="card-body">
+                <div class="stat">
+                    <span>Prediction</span>
+                    <h3 id="prediction">-</h3>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
